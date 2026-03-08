@@ -1,9 +1,10 @@
 # 💫 About Me:
-<br>Computer science student and former apprentice in Coal India, with strong software development skills and a 
+Computer science student and former apprentice in Coal India, with strong software development skills and a 
 proven track record of success in designing, coding, and testing applications through projects, internships, and real-
 world assignments. Proficient in multiple programming languages and frameworks, with hands-on experience in SAP
 ERP. Highlights include expertise as an Android, Java, and Flutter Developer, and a strong passion for Full-Stack Data
-Science and AI, alongside a continuous drive to embrace new technologies.<br>
+Science and AI, alongside a continuous drive to embrace new technologies.
+
 
 
 ## 🌐 Socials:
