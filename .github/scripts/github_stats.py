@@ -24,7 +24,7 @@ query($login: String!) {
     ) { totalCount }
     contributionsCollection {
       totalCommitContributions
-      restrictedContributionsCount
+      contributionCalendar { totalContributions }
     }
     repositories(ownerAffiliations: OWNER, isFork: false, first: 100,
                  privacy: PUBLIC) {
@@ -64,20 +64,24 @@ def fetch(login: str) -> dict:
 
 def summarize(user: dict) -> dict:
     repos = user["repositories"]["nodes"]
+    # Each repo gets equal weight, split by its language mix, so one repo
+    # with a large vendored or generated file can't dominate the bar.
     sizes: dict[str, list] = {}
     for repo in repos:
-        for edge in repo["languages"]["edges"]:
+        edges = [e for e in repo["languages"]["edges"]
+                 if e["node"]["name"] not in IGNORED_LANGUAGES]
+        repo_total = sum(e["size"] for e in edges)
+        for edge in edges:
             name = edge["node"]["name"]
-            if name in IGNORED_LANGUAGES:
-                continue
-            entry = sizes.setdefault(name, [0, edge["node"]["color"] or "#858585"])
-            entry[0] += edge["size"]
+            entry = sizes.setdefault(name, [0.0, edge["node"]["color"] or "#858585"])
+            entry[0] += edge["size"] / repo_total
     total = sum(v[0] for v in sizes.values()) or 1
     top = sorted(sizes.items(), key=lambda kv: kv[1][0], reverse=True)[:5]
     cc = user["contributionsCollection"]
     return {
         "stars": sum(r["stargazerCount"] for r in repos),
-        "commits": cc["totalCommitContributions"] + cc["restrictedContributionsCount"],
+        "contributions": cc["contributionCalendar"]["totalContributions"],
+        "commits": cc["totalCommitContributions"],
         "prs": user["pullRequests"]["totalCount"],
         "repos": user["repositories"]["totalCount"],
         "contributed": user["repositoriesContributedTo"]["totalCount"],
@@ -91,10 +95,10 @@ def render(s: dict) -> str:
     font = "'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace"
 
     rows = [
-        ("Commits (1 yr)", f"{s['commits']:,}", ""),
+        ("Contributions (1y)", f"{s['contributions']:,}", ""),
+        ("Commits (1y)", f"{s['commits']:,}", ""),
         ("Public repos", f"{s['repos']:,}", ""),
         ("Pull requests", f"{s['prs']:,}", ""),
-        ("Stars earned", f"{s['stars']:,}", ""),
         ("Contributed to", f"{s['contributed']:,}", ""),
     ]
     out = [
@@ -147,7 +151,7 @@ def render(s: dict) -> str:
     return "\n".join(out)
 
 
-SAMPLE = {"stars": 3, "commits": 412, "prs": 9, "repos": 21, "contributed": 4,
+SAMPLE = {"stars": 3, "contributions": 530, "commits": 412, "prs": 9, "repos": 21, "contributed": 4,
           "languages": [("Python", "#3572A5", 38.2), ("Dart", "#00B4AB", 24.9),
                         ("Java", "#b07219", 14.3), ("JavaScript", "#f1e05a", 11.6),
                         ("PHP", "#4F5D95", 6.0)]}
