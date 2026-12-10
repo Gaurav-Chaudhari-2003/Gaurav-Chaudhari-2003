@@ -58,7 +58,7 @@
 ## 📊 Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Gaurav-Chaudhari-2003&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
+  <img height="165" src="https://raw.githubusercontent.com/Gaurav-Chaudhari-2003/Gaurav-Chaudhari-2003/output/github-stats.svg" alt="GitHub stats" />
   <a href="https://leetcode.com/u/Gaurav-Chaudhari-2003"><img height="165" src="https://leetcard.jacoblin.cool/Gaurav-Chaudhari-2003?theme=dark&font=Fira%20Code" alt="LeetCode stats" /></a>
 </p>
 
