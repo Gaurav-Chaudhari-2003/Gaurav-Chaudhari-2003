@@ -1,0 +1,45 @@
+name: Update GitHub stats card
+
+on:
+  schedule:
+    - cron: "17 2 * * *" # daily
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/scripts/github_stats.py
+      - .github/workflows/github-stats.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: github-stats
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate card
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python .github/scripts/github_stats.py "${{ github.repository_owner }}" dist/github-stats.svg
+
+      - name: Publish to the output branch
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cd dist
+          git init -q -b output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add github-stats.svg
+          git commit -q -m "Update GitHub stats card"
+          git push -f "https://x-access-token:${GITHUB_TOKEN}@github.com/${{ github.repository }}.git" output
