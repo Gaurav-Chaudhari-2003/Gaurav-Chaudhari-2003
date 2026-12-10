@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/Gaurav-Chaudhari-2003">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=680&lines=AI+Engineer+%40+Stark+Digital%2C+Pune;Building+production+RAG+%26+Text-to-SQL+systems;LangGraph+multi-agent+workflows+%2B+MCP+tools;Real-time+computer+vision+with+YOLOv8+%26+OpenCV;Shipping+AI+to+edge+and+mobile+devices+%F0%9F%9A%80" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=680&lines=AI%2FML+Engineer+%7C+LLMs%2C+RAG+%26+Agentic+AI;Building+production+RAG+%26+Text-to-SQL+systems;LangGraph+multi-agent+workflows+%2B+MCP+tools;Real-time+computer+vision+with+YOLOv8+%26+OpenCV;Open+to+AI%2FML+Engineer+roles+%F0%9F%9A%80" alt="Typing intro" />
   </a>
 </p>
 
@@ -18,7 +18,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/📍%20Pune%2C%20India-1f2937?style=flat-square" alt="Location" />
-  <img src="https://img.shields.io/badge/💼%20AI%20Engineer%20%40%20Stark%20Digital-1f2937?style=flat-square" alt="Current role" />
+  <img src="https://img.shields.io/badge/🟢%20Open%20to%20Work-2EA043?style=flat-square" alt="Open to work" />
   <img src="https://img.shields.io/badge/🎓%20B.E.%20CSE%20%C2%B7%20SGPA%208.6-1f2937?style=flat-square" alt="Education" />
 </p>
 
@@ -26,7 +26,7 @@
 
 ## 💫 About Me
 
-I'm an **AI/ML Engineer at Stark Digital**, building **production LLM systems for government and enterprise clients**.
+I'm an **AI/ML Engineer** who has built **production LLM systems for government and enterprise clients** (most recently as a Trainee AI Engineer at Stark Digital).
 My work covers **retrieval-augmented generation (RAG)**, **natural-language-to-SQL analytics**, **LangGraph multi-agent workflows** and **real-time computer vision**,
 served with **FastAPI, PostgreSQL/pgvector, Celery and Redis**, and deployed on **edge and mobile devices**.
 
@@ -42,7 +42,8 @@ served with **FastAPI, PostgreSQL/pgvector, Celery and Redis**, and deployed on 
 
 | | |
 |---|---|
-| 💼 **Current role** | AI Engineer, Stark Digital (Pune), since Jun 2026 |
+| 🎯 **Looking for** | AI/ML Engineer, GenAI / LLM Engineer, Computer Vision Engineer roles (available immediately) |
+| 💼 **Most recent role** | Trainee AI Engineer, Stark Digital Media Services Pvt. Ltd., Pune (Jun – Nov 2026) |
 | 🎯 **Focus** | LLM applications, RAG, agentic AI, Text-to-SQL, computer vision, AI backends |
 | 🏛️ **Domain** | Government & enterprise AI (PMRDA, PMC, MIDC) |
 | 🛠️ **Core stack** | Python · PyTorch · LangGraph · LangChain · FastAPI · PostgreSQL/pgvector · Redis · Celery · YOLOv8 · Docker |
@@ -55,8 +56,8 @@ served with **FastAPI, PostgreSQL/pgvector, Celery and Redis**, and deployed on 
 
 ## 💼 Experience
 
-### 🤖 AI Engineer · Stark Digital, Pune
-<sub>**Jun 2026 – Present**</sub>
+### 🤖 Trainee AI Engineer · Stark Digital Media Services Pvt. Ltd., Pune
+<sub>**Jun 2026 – Nov 2026**</sub>
 
 - **Text-to-SQL analytics assistant** for **PMRDA & PMC** government databases (FastAPI, Vanna 2.0, PostgreSQL), with role-based access, a read-only SQL guard and questions in **English, Marathi and Hinglish**.
 - **Multi-tenant RAG document search platform (DMS):** hybrid **pgvector + keyword search**, HyDE fallback, multilingual query expansion and async ingestion on **Celery + Redis**.
@@ -231,7 +232,7 @@ served with **FastAPI, PostgreSQL/pgvector, Celery and Redis**, and deployed on 
 ## 🤝 Let's Connect
 
 I enjoy turning messy real-world data and documents into **reliable AI systems people actually use**.
-If you're working on LLM applications, RAG, agents or computer vision, or hiring for these roles, I'd love to talk!
+I'm **open to AI/ML Engineer roles** in LLM applications, RAG, agents and computer vision, and available to join immediately. If you're hiring, I'd love to talk!
 
 <p align="center">
   <a href="https://linkedin.com/in/gaurav-chaudhari-8129ab206"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
