@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="186" viewBox="0 0 500 186" role="img" aria-label="GitHub stats">
+<rect x="0.5" y="0.5" width="499" height="185" rx="4" fill="#1e1e1e" stroke="#3a3a3a"/>
+<g font-family="'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace">
+<g transform="translate(20,17) scale(1.1)" fill="#e6e6e6"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></g>
+<text x="48" y="33" fill="#e6e6e6" font-size="19" font-weight="600">GitHub Stats</text>
+<text x="480" y="33" fill="#9ca3af" font-size="13" text-anchor="end">@Gaurav-Chaudhari-2003</text>
+<text x="22" y="66" fill="#9ca3af" font-size="13">Contributions (1y)</text>
+<text x="222" y="66" fill="#e6e6e6" font-size="14" font-weight="600" text-anchor="end">215</text>
+<text x="22" y="91" fill="#9ca3af" font-size="13">Commits (1y)</text>
+<text x="222" y="91" fill="#e6e6e6" font-size="14" font-weight="600" text-anchor="end">204</text>
+<text x="22" y="116" fill="#9ca3af" font-size="13">Public repos</text>
+<text x="222" y="116" fill="#e6e6e6" font-size="14" font-weight="600" text-anchor="end">14</text>
+<text x="22" y="141" fill="#9ca3af" font-size="13">Pull requests</text>
+<text x="222" y="141" fill="#e6e6e6" font-size="14" font-weight="600" text-anchor="end">5</text>
+<text x="22" y="166" fill="#9ca3af" font-size="13">Contributed to</text>
+<text x="222" y="166" fill="#e6e6e6" font-size="14" font-weight="600" text-anchor="end">2</text>
+<line x1="246" y1="50" x2="246" y2="168" stroke="#3a3a3a"/>
+<text x="266" y="66" fill="#9ca3af" font-size="13">Top languages</text>
+<clipPath id="bar"><rect x="266" y="76" width="212" height="8" rx="4"/></clipPath>
+<g clip-path="url(#bar)">
+<rect x="266.00" y="76" width="65.38" height="8" fill="#3572A5"/>
+<rect x="330.88" y="76" width="49.95" height="8" fill="#f1e05a"/>
+<rect x="380.32" y="76" width="39.94" height="8" fill="#00B4AB"/>
+<rect x="419.76" y="76" width="39.25" height="8" fill="#b07219"/>
+<rect x="458.51" y="76" width="19.99" height="8" fill="#4F5D95"/>
+</g>
+<circle cx="271" cy="102" r="4.5" fill="#3572A5"/>
+<text x="282" y="106" fill="#e6e6e6" font-size="13">Python</text>
+<text x="478" y="106" fill="#9ca3af" font-size="13" text-anchor="end">30.3%</text>
+<circle cx="271" cy="118" r="4.5" fill="#f1e05a"/>
+<text x="282" y="122" fill="#e6e6e6" font-size="13">JavaScript</text>
+<text x="478" y="122" fill="#9ca3af" font-size="13" text-anchor="end">23.1%</text>
+<circle cx="271" cy="134" r="4.5" fill="#00B4AB"/>
+<text x="282" y="138" fill="#e6e6e6" font-size="13">Dart</text>
+<text x="478" y="138" fill="#9ca3af" font-size="13" text-anchor="end">18.4%</text>
+<circle cx="271" cy="150" r="4.5" fill="#b07219"/>
+<text x="282" y="154" fill="#e6e6e6" font-size="13">Java</text>
+<text x="478" y="154" fill="#9ca3af" font-size="13" text-anchor="end">18.1%</text>
+<circle cx="271" cy="166" r="4.5" fill="#4F5D95"/>
+<text x="282" y="170" fill="#e6e6e6" font-size="13">PHP</text>
+<text x="478" y="170" fill="#9ca3af" font-size="13" text-anchor="end">9.1%</text>
+</g></svg>
